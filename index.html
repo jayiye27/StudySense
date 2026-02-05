@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>StudySense Planner</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <h1>StudySense</h1>
+
+    <div class="task-input">
+        <input type="text" id="title" placeholder="Task title">
+
+        <select id="type">
+            <option>Homework</option>
+            <option>Quiz</option>
+            <option>Test</option>
+        </select>
+
+        <input type="date" id="dueDate">
+
+        <select id="priority">
+            <option value="1">High</option>
+            <option value="2">Medium</option>
+            <option value="3">Low</option>
+        </select>
+
+        <button id="addTask">Add Task</button>
+    </div>
+
+    <h2>Tasks</h2>
+    <ul id="taskList"></ul>
+
+</body>
+</html>
